@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>郭崇承 | 職涯探索首頁</title>
+    <style>
+        :root { --bg: #0b0b0b; --card: rgba(22, 22, 22, 0.9); --primary: #e60000; --text: #d1d1d1; }
+        * { box-sizing: border-box; }
+        body { 
+            font-family: 'PingFang TC', 'Microsoft JhengHei', sans-serif; 
+            background-color: var(--bg);
+            background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1510511459019-5dee224ff78b?q=80&w=2070');
+            background-attachment: fixed; background-size: cover;
+            color: var(--text); margin: 0; line-height: 1.6; 
+        }
+        nav { 
+            background: rgba(0,0,0,0.8); backdrop-filter: blur(10px); 
+            padding: 20px; text-align: center; border-bottom: 2px solid var(--primary); 
+            position: sticky; top: 0; z-index: 1000; 
+        }
+        nav a { color: #fff; text-decoration: none; margin: 0 15px; font-weight: 600; transition: 0.3s; }
+        nav a:hover { color: var(--primary); text-shadow: 0 0 8px var(--primary); }
+
+        .hero { padding: 80px 20px; text-align: center; }
+        .hero h1 { font-size: 3rem; color: #fff; margin: 0; letter-spacing: 5px; text-shadow: 0 0 15px rgba(230,0,0,0.5); }
+        .hero p { color: var(--primary); font-size: 1.1rem; margin-top: 10px; font-weight: bold; }
+
+        .container { max-width: 900px; margin: 0 auto 40px auto; padding: 0 20px; }
+        .card { 
+            background: var(--card); padding: 30px; border-radius: 8px; 
+            border: 1px solid #333; border-left: 5px solid var(--primary); 
+            margin-bottom: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.7); 
+        }
+        h2 { color: #fff; font-size: 1.5rem; margin-top: 0; }
+        .tag { background: #330000; color: #ff4d4d; padding: 5px 12px; border-radius: 3px; font-size: 0.85rem; margin-right: 8px; border: 1px solid var(--primary); }
+
+        .result-img-box { text-align: center; margin-top: 20px; border: 1px solid #444; border-radius: 4px; overflow: hidden; background: #000; }
+        .result-img-box img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            nav a { margin: 0 8px; font-size: 0.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">🏠 首頁 / 工作</a>
+    <a href="bio.html">📄 個人自傳</a>
+    <a href="plan.html">🚀 未來規劃</a>
+</nav>
+
+<div class="hero">
+    <h1>郭崇承</h1>
+    <p>靜宜資管 | 職涯探索與實作展示</p>
+</div>
+
+<div class="container">
+    <div class="card">
+        <h2>📊 職涯測驗結果：RIS 型</h2>
+        <p>經由 104 何倫碼測驗，我的結果為 <strong>RIS (實用、研究、社會)</strong>。這顯示我對於動手操作有著不錯的耐心，也願意學習技術知識來解決問題。以下是我的測驗結果截圖：</p>
+        <div class="result-img-box">
+            <img src="holland_result.png" alt="Holland 測驗截圖">
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🎯 目標職缺：MIS 助理工程師</h2>
+        <p><strong>目標產業：</strong> 科技製造業或一般企業資訊部</p>
+        <div style="margin-bottom:15px;">
+            <span class="tag">#電腦維修</span><span class="tag">#網路管理</span><span class="tag">#使用者支援</span>
+        </div>
+        <p><strong>選擇理由：</strong> MIS 是維持公司運作的重要基礎。我希望能從最基礎的硬體維護與系統排錯開始做起，將課堂所學的資管知識轉化為實際的運維能力。</p>
+    </div>
+</div>
+
+</body>
+</html>
